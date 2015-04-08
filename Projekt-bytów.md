@@ -10,8 +10,9 @@ Agenci rejestrują się w nadrzędnym agencie w celu dalszej analizy.
 Stan/dane agentów będą przechowywane w obiektach mongodb.
 
 Na przykładzie kanału europe:
-    http://www.reddit.com/r/europe/hot.json - pobranie 'gorących' wątków
-
-    http://www.reddit.com/r/europe/comments/31wdeu/meanwhile_in_warsaw.json - pobranie komentarzy z danego wątku
-
-    http://www.reddit.com/user/username/comments.json - pobranie wszystkich komentarzy danego użytkownika
+* pobranie 'gorących' wątków:
+    http://www.reddit.com/r/europe/hot.json 
+* pobranie komentarzy z danego wątku
+    http://www.reddit.com/r/europe/comments/31wdeu/meanwhile_in_warsaw.json
+* pobranie wszystkich komentarzy danego użytkownika
+    http://www.reddit.com/user/username/comments.json
