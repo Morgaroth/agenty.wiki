@@ -29,7 +29,7 @@ gdzie -u user:pass to nasze client id i secret z apki.
 
 W zwrotce dostaniemy json z access_token (np. 39844846-OhiUCniqCk8vscuekQ2vqSXXmQE) który możemy wykorzystać dalej:
 
-   curl -H 'Authorization: bearer 39844846-OhiUCniqCk8vscuekQ2vqSXXmQE' \
+    curl -H 'Authorization: bearer 39844846-OhiUCniqCk8vscuekQ2vqSXXmQE' \
 	"https://oauth.reddit.com/api/v1/me"
 
 Co zwróci nam piękny json. Należy zwrócić uwagę na dziwny header i adres.
