@@ -34,5 +34,28 @@ W zwrotce dostaniemy json z access_token (np. 39844846-OhiUCniqCk8vscuekQ2vqSXXm
 
 Co zwróci nam piękny json. Należy zwrócić uwagę na dziwny header i adres.
 
+# Dane z subreddit europe #
+
+## Lista postów ##
+Niepotrzebujemy authentykacji aby pobrać json z najnowszymi danymi:
+
+    http://www.reddit.com/r/europe.json?limit=100&sort=hot
+
+w zwrotce, w data.children.data.id znajduje się id danego posta.
+
+## Lista komentarzy ##
+Korzystając z podanego id możemy pobrać komentarze do posta:
+
+    http://www.reddit.com/r/europe/comments/37aq8b.json
+
+Komentarze będą mieć `author`, dodatkowo w `replies` będzie zagnieżdżona struktura odpowiedzi na komentarze. 
+
+## Komentarze użytkownika ##
+Bez autentykacji możemy również pobrać komentarze konkretnego użytkownika:
+
+   http://www.reddit.com/user/USERNAME.json
+
+
+
 
  
