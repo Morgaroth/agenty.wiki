@@ -12,14 +12,17 @@ Jak [rzecze dokumentacja](https://github.com/reddit/reddit/wiki/OAuth2#authoriza
     https://www.reddit.com/api/v1/authorize?client_id=CLIENT_ID&response_type=TYPE& state=RANDOM_STRING&redirect_uri=URI&duration=DURATION&scope=SCOPE_STRING
 
 Czyli przykładowe zapytanie powinno wyglądać następująco: 
-https://www.reddit.com/api/v1/authorize?client_id=_TAqSpN5lNWx5w&response_type=code&state=random123&redirect_uri=http://127.0.0.1/&duration=permanent&scope=identity,edit,flair,history,modconfig,modflair,modlog,modposts,modwiki,mysubreddits,privatemessages,read,report,save,submit,subscribe,vote,wikiedit,wikiread
+
+    https://www.reddit.com/api/v1/authorize?client_id=_TAqSpN5lNWx5w&response_type=code&state=random123&redirect_uri=http://127.0.0.1/&duration=permanent&scope=identity,edit,flair,history,modconfig,modflair,modlog,modposts,modwiki,mysubreddits,privatemessages,read,report,save,submit,subscribe,vote,wikiedit,wikiread
 
 Jak się to kliknie, to w query do 127.0.0.1 dostnaiemy coś w stylu:
-http://127.0.0.1/?state=random123&code=0oV3dJirJbF40rqXdH0X82THI_M
+
+    http://127.0.0.1/?state=random123&code=0oV3dJirJbF40rqXdH0X82THI_M
 
 Następnie z tym [idziemy po token](https://github.com/reddit/reddit/wiki/OAuth2#token-retrieval-code-flow)
 
 Post:
+
     curl -u _TAqSpN5lNWx5w:Rm6MjKxE831a6GErj1f9kl61FHU --data "grant_type=authorization_code&code=0oV3dJirJbF40rqXdH0X82THI_M&redirect_uri=http://127.0.0.1/" https://www.reddit.com/api/v1/access_token
 
 gdzie -u user:pass to nasze client id i secret z apki.
