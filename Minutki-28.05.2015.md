@@ -10,3 +10,4 @@ agent A ma interakcje, wysyła do wszystkich z którymi ma, następnie zapytuje 
 
 na razie wziąć max 3 agentów w głąb
 
+Jakie ostatecznie analizy i eksperymenty
