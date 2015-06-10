@@ -11,3 +11,11 @@
 [Projekt bytów](https://github.com/Morgaroth/agenty/wiki/2.-Projekt-byt%C3%B3w)
 
 [Opis rest-api Reddita](https://github.com/Morgaroth/agenty/wiki/Reddit-REST-API)
+
+## Minutki
+
+[09.94.2015](https://github.com/Morgaroth/agenty/wiki/Minutki---09.04.2015)
+
+[16.04.2015](https://github.com/Morgaroth/agenty/wiki/Minutki-16.04.2015)
+
+[28.05.2015](https://github.com/Morgaroth/agenty/wiki/Minutki-28.05.2015)
