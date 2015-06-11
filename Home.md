@@ -21,3 +21,5 @@
 [16.04.2015](https://github.com/Morgaroth/agenty/wiki/Minutki-16.04.2015)
 
 [28.05.2015](https://github.com/Morgaroth/agenty/wiki/Minutki-28.05.2015)
+
+[11.06.2015](https://github.com/Morgaroth/agenty/wiki/Minutki-11.06.2015)
