@@ -12,3 +12,13 @@ kliki na za tydzień
 rozwinąć dokumentacje - dodać szczegółowy opis klik i grup
 
 atrybuty grup i agentów
+
+dane powinny być przechowane
+
+Dokumentacja: opisy, byty, klasy. ISTOTNE!
+
+zasadnicze:
+- dokumentacja
+- analizy (grupy i kliki)
+- zapisywanie danych do bazy
+- prezentacja
