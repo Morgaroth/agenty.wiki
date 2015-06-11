@@ -4,13 +4,13 @@
 
 ## Spis treści
 
-[Wstęp](https://github.com/Morgaroth/agenty/wiki/Wst%C4%99p)
+[Wstęp](https://github.com/Morgaroth/agenty/wiki/0.-Wst%C4%99p)
 
 [Technologia](https://github.com/Morgaroth/agenty/wiki/1.-Technologia)
 
 [Projekt bytów](https://github.com/Morgaroth/agenty/wiki/2.-Projekt-byt%C3%B3w)
 
-[Opis rest-api Reddita](https://github.com/Morgaroth/agenty/wiki/Reddit-REST-API)
+[Opis rest-api Reddita](https://github.com/Morgaroth/agenty/wiki/3.-Reddit-REST-API)
 
 ## Minutki
 
