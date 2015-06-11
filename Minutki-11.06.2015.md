@@ -7,3 +7,8 @@ Na za tydzień prezentacja końcowa:
 do dokumentacji diagramy agentów i ich dokładniejszy opis
 na prezentacji też dodać 
 
+kliki na za tydzień
+
+rozwinąć dokumentacje - dodać szczegółowy opis klik i grup
+
+atrybuty grup i agentów
