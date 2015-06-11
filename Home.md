@@ -12,6 +12,8 @@
 
 [Opis rest-api Reddita](https://github.com/Morgaroth/agenty/wiki/3.-Reddit-REST-API)
 
+[Aplikacja](https://github.com/Morgaroth/agenty/wiki/Linki-do-aplikacji)
+
 ## Minutki
 
 [09.94.2015](https://github.com/Morgaroth/agenty/wiki/Minutki---09.04.2015)
