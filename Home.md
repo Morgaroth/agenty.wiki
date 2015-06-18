@@ -12,6 +12,16 @@
 
 [Opis rest-api Reddita](https://github.com/Morgaroth/agenty/wiki/3.-Reddit-REST-API)
 
+[Opis agentów](https://github.com/Morgaroth/agenty/wiki/4.-Opisy-agent%C3%B3w)
+
+[Opis pozostałych klas](https://github.com/Morgaroth/agenty/wiki/5.-Opis-pozosta%C5%82ych-klas)
+
+[Algorytm symulacji rozprzestrzeniania danych po systemie](https://github.com/Morgaroth/agenty/wiki/6.-Algorytm-symulacji-rozprzestrzeniania-danych-po-systemie)
+
+[Zapis do bazy](https://github.com/Morgaroth/agenty/wiki/7.-Zapis-do-bazy-danych)
+
+[Dalszy rozwój](https://github.com/Morgaroth/agenty/wiki/8.-Dalszy-rozw%C3%B3j)
+
 [Aplikacja](https://github.com/Morgaroth/agenty/wiki/Linki-do-aplikacji)
 
 ## Minutki
