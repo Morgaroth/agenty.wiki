@@ -1,0 +1,3 @@
+- user manual
+- opis dokładny agentów
+- zrobić grupy, analizy społeczne - kliki, analiza tekstu(stattystki) czy jest pozytywny czy nie
