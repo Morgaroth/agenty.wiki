@@ -30,7 +30,22 @@ Po podaniu numeru klasy, jest ona uruchamiana.
 
 Możliwe jest zbudowanie projektu do archiwum JAR wraz ze wszystkimi zależnościami wymagającego potem tylko javy do uruchomienia:
 
-## Budowanie serwera http
+## Serwera http
+
+Serwer HTTP ma być docelowo główną aplikacją umożliwiającą podgląd oraz sterowanie systemem agentów oraz symulacji.
+
+Aby zbudować serwer http, należy wykonać kilka poleceń w konsoli sbt:
+```scala
+set mainClass in assembly := Some("io.github.morgaroth.agenty.api.Server")
+set assemblyJarName in assembly := "http-serwer.jar"
+assembly
+```
 
 ## Budowanie programu do wiersza poleceń
-
+Program do wiersza poleceń służy do wykonania zadania pobierania dużych ilości redditów do bazy danych.
+Aby zbudować ten program jako samouruchamiane archiwum JAR, należy wykonać kilka poleceń w konsoli sbt:
+```scala
+set mainClass in assembly := Some("io.github.morgaroth.agenty.api.FetchDataApp")
+set assemblyJarName in assembly := "download.jar"
+assembly
+```
