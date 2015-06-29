@@ -42,10 +42,11 @@ assembly
 ```
 
 ## Budowanie programu do wiersza poleceń
-Program do wiersza poleceń służy do wykonania zadania pobierania dużych ilości redditów do bazy danych.
+
+Program do wiersza poleceń służy do wykonania istotniejszych zadań.
 Aby zbudować ten program jako samouruchamiane archiwum JAR, należy wykonać kilka poleceń w konsoli sbt:
 ```scala
-set mainClass in assembly := Some("io.github.morgaroth.agenty.api.FetchDataApp")
-set assemblyJarName in assembly := "download.jar"
+set mainClass in assembly := Some("io.github.morgaroth.agenty.api.Command")
+set assemblyJarName in assembly := "command.jar"
 assembly
 ```
