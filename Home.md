@@ -22,9 +22,9 @@
 
 [Budowanie - uruchomienie](https://github.com/Morgaroth/agenty/wiki/Budowanie)
 
-[Analizy](https://github.com/Morgaroth/agenty/wiki/Analizy)
-
 [Użycie](https://github.com/Morgaroth/agenty/wiki/U%C5%BCycie)
+
+[Analizy](https://github.com/Morgaroth/agenty/wiki/Analizy)
 
 [Dalszy rozwój](https://github.com/Morgaroth/agenty/wiki/8.-Dalszy-rozw%C3%B3j)
 
