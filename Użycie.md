@@ -28,3 +28,26 @@ $ java -jar command.jar simulate
 ```
 
 wykonanie zakończy się wypisaniem zebranych statystyk w konsoli.
+
+group statistics statistics:
+
+| reddits time live | count of occur |
+| ----------------- | -------------- |
+| 1 | 374 |
+
+reddit group statistics statistics:
+
+| groups from reddit | count of occur |
+| ----------------- | -------------- |
+| 16 | 1 |
+| 12 | 1 |
+| 11 | 1 |
+| 8 |  2 |
+| 7 | 4 |
+| 6 | 1 |
+| 5 | 7 |
+| 4 |  10 |
+| 3  | 13
+| 2 |  40 |
+| 1 | 91 |
+| 0 | 933 |
