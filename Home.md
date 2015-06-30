@@ -41,3 +41,7 @@
 [11.06.2015](https://github.com/Morgaroth/agenty/wiki/Minutki-11.06.2015)
 
 [18.06.2015](https://github.com/Morgaroth/agenty/wiki/Minutki-18.06.2015)
+
+## PDF'y z wiki
+
+[Link](https://www.dropbox.com/s/wxrk3oaepbv1yql/doc.zip?dl=0)
