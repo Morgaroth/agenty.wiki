@@ -47,3 +47,7 @@
 [Link do dokumentacji](https://www.dropbox.com/s/wxrk3oaepbv1yql/doc.zip?dl=0)
 
 [Kod w paczce](https://github.com/Morgaroth/agenty/archive/master.zip)
+
+### Paczka z kodem, dokumentacją oraz źródłami
+
+[Link](https://www.dropbox.com/s/y12jvgy6mkow0x7/agenty.zip?dl=0)
