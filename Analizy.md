@@ -15,7 +15,7 @@ takie wyniki otrzymaliśmy z analizy 1100 redditów wraz z komentarzami
 
 ## 2. poboczna: ilość wykształcających się grup z jednego reddita
 
-Z czystej ciekawości sprawdziliśmy również, jak wiele grup 3 osobowych wykształca się w każdym reddicie, i okazało sie, że mało, tylko z 15% redditów otrzymaliśmy jakiekolwiek grupy do analizy. to również nasuwa wniosek, że typowu użytkownik reddit/europe jest bardziej nastawiony na jednorazową wypowiedź w temacie, aniżeli dłuższą rozmowę w komentarzach.
+Z czystej ciekawości sprawdziliśmy również, jak wiele grup 3 osobowych wykształca się w każdym reddicie, i okazało sie, że mało, tylko z 15% redditów otrzymaliśmy jakiekolwiek grupy do analizy. To również nasuwa wniosek, że typowy użytkownik reddit/europe jest bardziej nastawiony na jednorazową wypowiedź w temacie, aniżeli dłuższą rozmowę w komentarzach.
 
 Poniżej zamieszczono wyniki z analizy
 
