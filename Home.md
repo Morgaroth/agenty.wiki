@@ -20,6 +20,12 @@
 
 [Zapis do bazy](https://github.com/Morgaroth/agenty/wiki/7.-Zapis-do-bazy-danych)
 
+[Budowanie - uruchomienie](https://github.com/Morgaroth/agenty/wiki/Budowanie)
+
+[Analizy](https://github.com/Morgaroth/agenty/wiki/Analizy)
+
+[Użycie](https://github.com/Morgaroth/agenty/wiki/U%C5%BCycie)
+
 [Dalszy rozwój](https://github.com/Morgaroth/agenty/wiki/8.-Dalszy-rozw%C3%B3j)
 
 [Aplikacja](https://github.com/Morgaroth/agenty/wiki/Linki-do-aplikacji)
